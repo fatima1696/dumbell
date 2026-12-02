@@ -1,0 +1,20 @@
+[
+  {"id": "01", "text": "Some power lines have heavy dumbbells hanging on them."},
+  {"id": "02", "text": "They are not decoration."},
+  {"id": "03", "text": "A steady, gentle wind blows across a cable."},
+  {"id": "04", "text": "Air swirls off its back, first on one side, then the other."},
+  {"id": "05", "text": "Each swirl gives the cable a tiny push."},
+  {"id": "06", "text": "The cable starts to shake."},
+  {"id": "07", "text": "The movement is small, often less than the width of the cable."},
+  {"id": "08", "text": "But it repeats millions of times."},
+  {"id": "09", "text": "Slowly, the strands crack, mostly near the towers."},
+  {"id": "10", "text": "Engineers tried clamping weights tight to the line."},
+  {"id": "11", "text": "They did almost nothing."},
+  {"id": "12", "text": "So how can a weight stop a vibration?"},
+  {"id": "13", "text": "In the 1920s, George Stockbridge hung the weights on a short, flexible cable instead."},
+  {"id": "14", "text": "When the line shakes, the weights swing out of step with it."},
+  {"id": "15", "text": "That pushes back against the shaking."},
+  {"id": "16", "text": "The bending cable also turns the motion into heat."},
+  {"id": "17", "text": "This device is called a Stockbridge damper."},
+  {"id": "18", "text": "Next time you pass a power line, look for the dumbbells."}
+]

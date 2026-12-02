@@ -1,0 +1,27 @@
+{
+  "name": "powerline-dumbbells-video",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "remotion studio",
+    "voice": "node scripts/generate-voiceover.mjs",
+    "voice:force": "node scripts/generate-voiceover.mjs --force",
+    "render": "remotion render PowerLines out/powerline.mp4 --gl=angle",
+    "render:ci": "remotion render PowerLines out/powerline.mp4 --gl=swangle --concurrency=2",
+    "still": "remotion still PowerLines out/frame.png --frame=150 --gl=angle"
+  },
+  "dependencies": {
+    "@react-three/fiber": "8.17.10",
+    "@remotion/cli": "4.0.503",
+    "@remotion/three": "4.0.503",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.503",
+    "three": "0.169.0"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "@types/three": "0.169.0",
+    "typescript": "5.6.3"
+  }
+}
